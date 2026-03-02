@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browser Locked</title>
+    <link rel="stylesheet" href="lock.css">
+</head>
+<body>
+    <div class="lock-container">
+        <div class="lock-icon">🔒</div>
+        <h1>Browser Locked</h1>
+        <p>Please enter your password to continue.</p>
+        <div class="input-group">
+            <input type="password" id="passwordInput" placeholder="Enter Password" />
+            <button id="unlockBtn">Unlock</button>
+        </div>
+        <div style="margin-top: 10px;">
+            <a href="#" id="showHintLink" style="color: #3498db; text-decoration: none; font-size: 14px;">Need a hint?</a>
+            <p id="hintText" style="display: none; color: #f1c40f; margin-top: 5px; font-size: 14px;"></p>
+        </div>
+        <p id="errorMessage" class="error"></p>
+        <div style="margin-top: 20px; font-size: 12px; color: rgba(255,255,255,0.5);">
+            Developed by Mahmudul Hasan Sheepu
+        </div>
+    </div>
+    <script src="lock.js"></script>
+</body>
+</html>

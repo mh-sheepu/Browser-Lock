@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Browser Lock Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h3>Browser Lock</h3>
+  <div class="section">
+    <div>
+      <label for="newPassword">Manage Security</label>
+      <input type="password" id="newPassword" placeholder="Set New Password">
+      <input type="text" id="passwordHint" placeholder="Password Hint (Optional)">
+      <button id="saveBtn">Save Changes</button>
+    </div>
+    
+    <div id="status" class="status"></div>
+    
+    <hr>
+    
+    <button id="lockNowBtn">Lock Browser Now</button>
+  </div>
+
+  <div class="footer">
+    Developed by Mahmudul Hasan Sheepu
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
